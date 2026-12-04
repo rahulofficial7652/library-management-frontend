@@ -13,7 +13,7 @@ Next.js App Router + TypeScript frontend for the Spring Boot Library Management 
 ## Prerequisites
 
 - **Node.js:** v20+ (verified on v24.22.3)
-- **Package Manager:** `pnpm` (project uses `pnpm@12.25.1`)
+- **Package Manager:** `npm`
 - **Backend Service:** Running Spring Boot Library Management System backend implementing `/api/v1/*`
 
 ## Setup & Commands
@@ -33,16 +33,16 @@ Next.js App Router + TypeScript frontend for the Spring Boot Library Management 
 3. Install dependencies and start the development server:
 
    ```bash
-   pnpm install
-   pnpm dev
+   npm install
+   npm run dev
    ```
 
 4. Production verification commands:
 
    ```bash
-   pnpm lint
-   pnpm exec tsc --noEmit
-   pnpm build
+   npm run lint
+   npx tsc --noEmit
+   npm run build
    ```
 
 ## Backend Prerequisites & Notes
