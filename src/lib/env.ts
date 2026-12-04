@@ -1,4 +1,5 @@
-export const DEFAULT_API_ORIGIN = "http://localhost:8080";
+export const DEFAULT_API_ORIGIN =
+  process.env.NODE_ENV === "development" ? "http://localhost:8080" : "";
 export const API_PREFIX = "/api/v1";
 
 /**
